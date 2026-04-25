@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body
+        {
+            border:1px solid black;
+            height: 100rem;
+            width: 50%;
+            
+           
+        }
+       span
+       {
+          display: flex;
+       }
+       .a,.b,.c,.d
+       {
+            border: 3px solid black;
+            height: 500px;
+            width: 500px
+       }
+        .a
+        {
+            ;
+            background-color: blue;
+            border-radius: 50%;
+            animation-name: right;
+            animation-duration: 2s;
+            animation-iteration-count:infinite;
+            animation-timing-function:ease-in;
+            animation-direction:alternate-reverse;
+            animation-fill-mode: forwards;
+            /* animation-delay: 7s; */
+            
+        }
+        .b
+        {
+            background-color: rgb(198, 57, 115);
+            border-radius: 50%;
+            animation-name: left;
+            animation-duration: 2s;
+            animation-iteration-count:infinite;
+            animation-timing-function:ease-in;
+            animation-direction:alternate-reverse;
+            animation-fill-mode: forwards;
+        }
+        .c
+        {
+            border-radius: 50%;
+              animation-name: right;
+            animation-duration: 2s;
+            animation-iteration-count:infinite;
+            animation-timing-function:ease-in;
+            animation-direction:alternate-reverse;
+            animation-fill-mode: forwards;
+            background-color: aqua;
+            
+        }
+        .d
+        {
+            border-radius: 50%;
+             animation-name: left;
+            animation-duration: 2s;
+            animation-iteration-count:infinite;
+            animation-timing-function:ease-in;
+            animation-direction:alternate-reverse;
+            animation-fill-mode: forwards;
+            background-color: thistle;
+        }
+        @keyframes right 
+        {
+           from
+           {
+            transform: translatey(0);
+           } 
+           to 
+           {
+             transform: translatey(900px);
+           }
+        }
+        @keyframes left
+        {
+           from
+           {
+            transform: translatey(900px);
+           } 
+           to
+           {
+            transform: translateY(0);
+           }
+            
+        }
+    </style>
+</head>
+<body>
+<span>
+    <div class="a"></div>
+    <div class="b"></div>
+    <div class="c"></div>
+    <div class="d"></div>
+</span>
+</body>
+</html>
